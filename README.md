@@ -1,4 +1,4 @@
-﻿# 🤖 Multi-Agent Research Assistant with LangGraph
+# 🤖 Multi-Agent Research Assistant with LangGraph
 
 [![LangGraph](https://img.shields.io/badge/LangGraph-v0.2+-blue.svg)](https://github.com/langchain-ai/langgraph)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-green.svg)](https://www.python.org/)

@@ -1,4 +1,4 @@
-﻿"""
+"""
 Multi-Agent Research Assistant with LangGraph
 """
 

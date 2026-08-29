@@ -1,4 +1,4 @@
-﻿"""
+"""
 CLI runner for the Multi-Agent Research Assistant with LangGraph.
 Allows running research queries, human-in-the-loop analyst feedback, and report generation from the terminal.
 """

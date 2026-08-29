@@ -1,4 +1,4 @@
-﻿import operator
+import operator
 import os
 from typing import Annotated, List
 from pydantic import BaseModel, Field

@@ -1,4 +1,4 @@
-﻿# Core LangGraph & LangChain ecosystem
+# Core LangGraph & LangChain ecosystem
 langgraph>=0.2.0
 langgraph-cli[inmem]
 langgraph-sdk
