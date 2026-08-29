@@ -1,0 +1,32 @@
+﻿[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-research-assistant"
+version = "0.1.0"
+description = "A multi-agent research assistant workflow built with LangGraph, Tavily Search, and Wikipedia retrieval."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Abhijeet" }
+]
+dependencies = [
+    "langgraph>=0.2.0",
+    "langgraph-cli[inmem]",
+    "langgraph-sdk",
+    "langgraph-checkpoint-sqlite",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-community>=0.3.0",
+    "langchain-tavily>=0.1.0",
+    "wikipedia>=1.4.0",
+    "langsmith>=0.1.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

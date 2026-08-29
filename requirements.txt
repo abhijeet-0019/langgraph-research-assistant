@@ -1,0 +1,20 @@
+﻿# Core LangGraph & LangChain ecosystem
+langgraph>=0.2.0
+langgraph-cli[inmem]
+langgraph-sdk
+langgraph-checkpoint-sqlite
+
+# Model integrations & tooling
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-tavily>=0.1.0
+wikipedia>=1.4.0
+
+# Tracing & Utilities
+langsmith>=0.1.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Interactive Notebook support
+notebook
